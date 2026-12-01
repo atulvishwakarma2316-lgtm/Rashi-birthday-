@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8e3e6">
+<title>For Rashi — Happy Birthday</title>
+<style>
+:root{color-scheme:light;--deep:#7a4a58;--ink:#5a424b;--pink:#f4a6b8;--gold:#d4a35f;--muted:#9a7f86;--bg-a:#fde9ee;--bg-b:#f8dfe9;--bg-c:#fff3e6;--card:rgba(255,251,248,.82);--btn-text:#fff;--line:rgba(212,163,95,.4);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--deep:#f6d3dc;--ink:#ecdde1;--pink:#e58aa3;--gold:#e0b87a;--muted:#b9a0a7;--bg-a:#1f1519;--bg-b:#2b1b24;--bg-c:#20181a;--card:rgba(48,33,40,.82);--btn-text:#2b1b24;--line:rgba(224,184,122,.35)}}
+:root[data-theme="dark"]{color-scheme:dark;--deep:#f6d3dc;--ink:#ecdde1;--pink:#e58aa3;--gold:#e0b87a;--muted:#b9a0a7;--bg-a:#1f1519;--bg-b:#2b1b24;--bg-c:#20181a;--card:rgba(48,33,40,.82);--btn-text:#2b1b24;--line:rgba(224,184,122,.35)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:linear-gradient(160deg,var(--bg-a),var(--bg-b) 50%,var(--bg-c));background-attachment:fixed;min-height:100vh;overflow-x:hidden}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.wrap{position:relative;z-index:2;width:min(760px,92%);margin:auto;padding:30px 0 60px}
+header{text-align:center;padding:34px 0 8px}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:normal;font-size:clamp(50px,13vw,92px);color:var(--deep);margin:14px 0 6px;line-height:1}
+h1 span{display:inline-block;animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-3deg)}}
+.sub{font-style:italic;color:var(--muted);font-size:clamp(16px,3.4vw,20px)}
+.card{background:var(--card);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:28px;box-shadow:0 20px 50px rgba(160,90,110,.14);padding:clamp(22px,5vw,44px);margin:26px auto;text-align:center;transition:transform .25s ease;will-change:transform}
+.small{font:12px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h2{font-weight:normal;color:var(--deep);font-size:clamp(26px,5.5vw,36px);margin:8px 0}
+p{font-size:18px;line-height:1.8}
+button{border:0;border-radius:999px;padding:14px 26px;background:linear-gradient(135deg,var(--deep),#a2677a);color:var(--btn-text);font:15px Arial,sans-serif;letter-spacing:.03em;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 20px rgba(122,74,88,.25)}
+button:hover{transform:translateY(-3px) scale(1.03)}
+button:active{transform:scale(.96)}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.ghost{background:transparent;color:var(--deep);border:1px solid var(--pink);box-shadow:none}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.cake{width:min(260px,70%);margin:10px auto 0;display:block;overflow:visible}
+.flame{transform-origin:center bottom;transform-box:fill-box;animation:flick .5s ease-in-out infinite alternate;transition:opacity .4s,transform .4s}
+.out .flame{opacity:0;transform:scale(.1) translateY(-6px);animation:none}
+.smoke{opacity:0}
+.out .smoke{animation:smoke 1.6s ease-out forwards}
+@keyframes flick{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.9,1.12) rotate(3deg)}}
+@keyframes smoke{0%{opacity:.7;transform:translateY(0)}100%{opacity:0;transform:translateY(-34px)}}
+.hidden{display:none}
+.poem{margin-top:22px;font-size:17px;line-height:1.95}
+.poem p{margin:0 0 20px;font-size:inherit}
+.poem .ln{display:block;opacity:0;transform:translateY(10px);animation:in .7s ease forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.em{font-style:italic;color:var(--pink)}
+.sig{font-style:italic;font-size:21px;color:var(--deep);margin-top:14px}
+.orn{color:var(--gold);letter-spacing:.4em;margin:14px 0}
+.heart{display:inline-block;animation:beat 1.4s ease-in-out infinite;color:var(--pink)}
+@keyframes beat{15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}}
+.wish{min-height:56px;font-style:italic;font-size:20px;color:var(--deep);margin:18px 0 0}
+.footer{text-align:center;font:12px Arial,sans-serif;letter-spacing:.1em;color:var(--muted);padding:10px}
+.giftbtn{background:none;box-shadow:none;padding:0;border-radius:20px;display:block;margin:16px auto 0}
+.giftbtn:hover{transform:scale(1.04)}
+.gift{width:190px;overflow:visible;display:block}
+.gift:not(.on){animation:wig 2.4s ease-in-out infinite}
+@keyframes wig{0%,40%,100%{transform:rotate(0)}10%{transform:rotate(-5deg)}20%{transform:rotate(5deg)}30%{transform:rotate(-3deg)}}
+.gift .lid{transform-box:fill-box;transform-origin:left bottom;transition:transform .8s cubic-bezier(.3,1.6,.5,1)}
+.gift.on .lid{transform:translate(22px,-56px) rotate(-20deg)}
+.gift .glow{opacity:0;transition:opacity .6s .2s}
+.gift.on .glow{opacity:1}
+.gcard{max-height:0;opacity:0;overflow:hidden;transition:max-height 1s ease,opacity 1s ease .3s;margin-top:0}
+.opened .gcard{max-height:520px;opacity:1;margin-top:18px}
+.ticket{border:2px dashed var(--gold);border-radius:20px;padding:18px 16px;background:rgba(244,166,184,.12)}
+.reveal{animation:in .8s ease both}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<main class="wrap">
+  <header>
+    <div class="eyebrow">A little birthday note, made with care</div>
+    <h1 id="name" aria-label="For Rashi"></h1>
+    <div class="sub">A celebration of the lovely person you are</div>
+    <div class="orn">✧ ❀ ✧</div>
+  </header>
+
+  <section class="card tilt" id="cakeCard">
+    <div class="small">Today is yours</div>
+    <h2>Happy Birthday, Rashi! <span class="heart">♡</span></h2>
+    <p>Some people make the world feel a little kinder simply by being in it. Make a wish, then tap the button to blow out the candles.</p>
+    <svg class="cake" id="cake" viewBox="0 0 260 230" role="img" aria-label="A birthday cake with three candles">
+      <ellipse cx="130" cy="214" rx="112" ry="12" fill="#000" opacity=".08"/>
+      <rect x="30" y="140" width="200" height="70" rx="18" fill="#f9c9d6"/>
+      <rect x="50" y="92" width="160" height="56" rx="16" fill="#fde3ea"/>
+      <path d="M30 152c14 14 24 14 36 0s24 14 36 0 24 14 36 0 24 14 36 0 24 14 36 0 12 4 20-8v-6H30z" fill="#fff6f0"/>
+      <path d="M50 104c12 12 22 12 32 0s22 12 32 0 22 12 32 0 22 12 32 0 8 4 12-4v-8H50z" fill="#fff6f0"/>
+      <circle cx="70" cy="178" r="6" fill="#e58aa3"/><circle cx="130" cy="184" r="6" fill="#d4a35f"/><circle cx="190" cy="178" r="6" fill="#e58aa3"/>
+      <g id="candles">
+        <rect x="88" y="58" width="10" height="38" rx="4" fill="#ffd9a8"/><rect x="125" y="52" width="10" height="44" rx="4" fill="#f4a6b8"/><rect x="162" y="58" width="10" height="38" rx="4" fill="#ffd9a8"/>
+        <g class="flame"><path d="M93 34c8 8 8 16 0 20-8-4-8-12 0-20z" fill="#ffb347"/><path d="M93 41c4 4 4 8 0 10-4-2-4-6 0-10z" fill="#fff3b0"/></g>
+        <g class="flame" style="animation-delay:.15s"><path d="M130 28c8 8 8 16 0 20-8-4-8-12 0-20z" fill="#ffb347"/><path d="M130 35c4 4 4 8 0 10-4-2-4-6 0-10z" fill="#fff3b0"/></g>
+        <g class="flame" style="animation-delay:.3s"><path d="M167 34c8 8 8 16 0 20-8-4-8-12 0-20z" fill="#ffb347"/><path d="M167 41c4 4 4 8 0 10-4-2-4-6 0-10z" fill="#fff3b0"/></g>
+        <g class="smoke"><circle cx="93" cy="40" r="5" fill="#bbb"/><circle cx="130" cy="34" r="5" fill="#bbb"/><circle cx="167" cy="40" r="5" fill="#bbb"/></g>
+      </g>
+    </svg>
+    <div class="wish" id="wish" aria-live="polite"></div>
+    <div class="row">
+      <button id="blow">Blow the candles 🕯️</button>
+      <button class="ghost" id="balloons">Balloons 🎈</button>
+      <button class="ghost" id="music" aria-pressed="false">Music ♪</button>
+    </div>
+  </section>
+
+  <section class="card tilt hidden" id="letter" aria-live="polite">
+    <div class="small">A few words from a friend</div>
+    <h2>For you, on your birthday</h2>
+    <div class="orn">— ✧ —</div>
+    <div class="poem" id="poem">
+      <p>Some people enter quietly,<br>without knowing what they’ll mean;<br>then become a lovely part<br>of places in our hearts unseen.</p>
+      <p>Rashi, I’m glad our paths once crossed,<br>and grateful for the friend I found.<br>Though miles and busy days can make<br>our conversations less frequent now,</p>
+      <p>I hope you never read the silence<br>as a sign that I forgot.<br>Life sometimes scatters all our hours,<br>but it cannot change the good I’ve got</p>
+      <p>from knowing you, from wishing you<br>the very best that life can bring.<br>Some friendships need no grand display<br>to still mean something.</p>
+      <p>So may this year be kind to you,<br>with little joys and dreams come true;<br>good people, peace, and reasons to smile<br>on ordinary days as well as special ones.</p>
+      <p class="em">And if you ever wonder where you stand,<br>know this: you are remembered with warmth,<br>and your friendship matters to me.</p>
+    </div>
+    <div class="sig">Happy Birthday, Rashi. <span class="heart">♡</span></div>
+    <div class="row"><button id="more">One last thing…</button></div>
+  </section>
+
+  <section class="card tilt hidden" id="last" aria-live="polite">
+    <div class="small">One last thing</div>
+    <h2>A wish just for you</h2>
+    <p>I hope you keep finding reasons to be excited about tomorrow. I hope the people around you remind you how valued you are, and I hope you give yourself credit for how far you’ve come.</p>
+    <p>Thank you for being you, Rashi. Have a beautiful birthday and an even more beautiful year ahead.</p>
+    <div class="sig">With warm wishes, from your friend <span class="heart">♡</span></div>
+    <div class="row"><button id="giftOpen">Your gift is waiting 🎁</button><button class="ghost" id="again">Celebrate again ✨</button><button class="ghost" id="top">Back to the top ↑</button></div>
+  </section>
+  <section class="card tilt hidden" id="giftCard" aria-live="polite">
+    <div class="small">A little surprise</div>
+    <h2>This one’s for you 🎁</h2>
+    <p style="margin:6px 0 0" id="giftHint">Tap the gift to open it</p>
+    <button class="giftbtn" id="giftBtn" aria-label="Open the gift">
+      <svg class="gift" id="gift" viewBox="0 0 200 190" aria-hidden="true">
+        <ellipse cx="100" cy="180" rx="80" ry="8" fill="#000" opacity=".08"/>
+        <g class="glow"><circle cx="100" cy="90" r="70" fill="#ffe9a8" opacity=".55"/><circle cx="100" cy="90" r="44" fill="#fff6cf" opacity=".8"/></g>
+        <rect x="28" y="88" width="144" height="86" rx="10" fill="#f4a6b8"/>
+        <rect x="90" y="88" width="20" height="86" fill="#fff3e6"/>
+        <circle cx="52" cy="118" r="5" fill="#fff" opacity=".6"/><circle cx="148" cy="140" r="5" fill="#fff" opacity=".6"/><circle cx="60" cy="152" r="4" fill="#fff" opacity=".6"/>
+        <g class="lid">
+          <rect x="20" y="62" width="160" height="32" rx="10" fill="#e58aa3"/>
+          <rect x="90" y="62" width="20" height="32" fill="#fff3e6"/>
+          <path d="M100 62c-30-34-58-8-34 2 12 4 26 2 34-2zM100 62c30-34 58-8 34 2-12 4-26 2-34-2z" fill="#fff3e6"/>
+          <circle cx="100" cy="62" r="7" fill="#d4a35f"/>
+        </g>
+      </svg>
+    </button>
+    <div class="gcard"><div class="ticket">
+      <div class="small">Birthday gift voucher</div>
+      <h2 style="margin:6px 0">One long catch-up, just us ♡</h2>
+      <p style="margin:0;font-size:17px">Valid anytime, no expiry. Pick the day, and we’ll talk about everything we’ve missed. Happy Birthday, Rashi!</p>
+    </div></div>
+  </section>
+  <div class="footer">MADE ESPECIALLY FOR RASHI · WITH FRIENDSHIP</div>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// bouncing name
+"For Rashi".split("").forEach((c,i)=>{const s=document.createElement("span");s.textContent=c===" "?"\u00a0":c;s.style.animationDelay=(i*.12)+"s";s.setAttribute("aria-hidden","true");$("name").appendChild(s)});
+
+// canvas fx
+const cv=$("fx"),ctx=cv.getContext("2d");let W,H,dpr=Math.min(devicePixelRatio||1,2);
+function size(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+size();addEventListener("resize",size);
+const glyphs=["♡","✿","✧","❀","✦","♥"],cols=["#f4a6b8","#d4a35f","#e58aa3","#f9c9d6","#c9a0dc","#ffd9a8"];
+const floaters=[],bits=[];
+for(let i=0;i<(reduce?8:22);i++)floaters.push({x:Math.random()*W,y:Math.random()*H,s:12+Math.random()*16,v:.2+Math.random()*.5,g:glyphs[i%glyphs.length],c:cols[i%cols.length],p:Math.random()*6,a:.18+Math.random()*.25});
+function burst(x,y,n=60){if(reduce)n=12;for(let i=0;i<n;i++){const a=Math.random()*6.28,v=3+Math.random()*7;bits.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-4,g:Math.random()<.5?glyphs[i%6]:"■",c:cols[i%6],s:8+Math.random()*12,r:Math.random()*6,vr:(Math.random()-.5)*.3,l:1,d:.008+Math.random()*.01,grav:.18})}}
+function balloon(){const x=Math.random()*W;bits.push({x,y:H+40,vx:(Math.random()-.5)*.6,vy:-(1.4+Math.random()*1.6),g:"🎈",c:"#000",s:34+Math.random()*18,r:0,vr:0,l:1,d:.0015,grav:0,sway:Math.random()*6})}
+let last=null;
+function frame(t){ctx.clearRect(0,0,W,H);
+ floaters.forEach(f=>{f.y-=f.v;f.p+=.01;if(f.y<-30){f.y=H+30;f.x=Math.random()*W}ctx.globalAlpha=f.a;ctx.fillStyle=f.c;ctx.font=f.s+"px serif";ctx.fillText(f.g,f.x+Math.sin(f.p)*18,f.y)});
+ for(let i=bits.length-1;i>=0;i--){const b=bits[i];b.x+=b.vx+(b.sway?Math.sin(t/400+b.sway)*.8:0);b.y+=b.vy;b.vy+=b.grav;b.vx*=b.grav?.99:1;b.r+=b.vr;b.l-=b.d;if(b.l<=0||b.y>H+60||b.y<-80){bits.splice(i,1);continue}
+  ctx.save();ctx.globalAlpha=Math.max(0,Math.min(1,b.l*1.5));ctx.translate(b.x,b.y);ctx.rotate(b.r);ctx.fillStyle=b.c;ctx.font=b.s+"px serif";ctx.textAlign="center";ctx.fillText(b.g,0,0);ctx.restore()}
+ ctx.globalAlpha=1;requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+// sparkle trail
+if(!reduce)addEventListener("pointermove",e=>{if(Math.random()<.5)bits.push({x:e.clientX,y:e.clientY,vx:(Math.random()-.5)*1.2,vy:Math.random()*1.2,g:"✦",c:cols[Math.floor(Math.random()*6)],s:8+Math.random()*8,r:0,vr:.1,l:.8,d:.025,grav:.02})});
+addEventListener("pointerdown",e=>{if(!e.target.closest("button"))burst(e.clientX,e.clientY,10)});
+// tilt cards
+if(!reduce&&matchMedia("(hover:hover)").matches)document.querySelectorAll(".tilt").forEach(c=>{c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${-y*4}deg) rotateY(${x*5}deg)`});c.addEventListener("pointerleave",()=>c.style.transform="")});
+// music (Web Audio, no files)
+let ac,playing=false,timer;
+const N={C:261.63,D:293.66,E:329.63,F:349.23,G:392,A:440,B:466.16,H:523.25};
+const tune=[["C",.75],["C",.25],["D",1],["C",1],["F",1],["E",2],["C",.75],["C",.25],["D",1],["C",1],["G",1],["F",2],["C",.75],["C",.25],["H",1],["A",1],["F",1],["E",1],["D",1],["B",.75],["B",.25],["A",1],["F",1],["G",1],["F",2]];
+function play(){if(!ac)ac=new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();let t=ac.currentTime+.1;const b=.42;
+ tune.forEach(([n,d])=>{const o=ac.createOscillator(),g=ac.createGain();o.type="triangle";o.frequency.value=N[n];g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+d*b);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d*b+.05);t+=d*b});
+ timer=setTimeout(()=>{if(playing)play()},(t-ac.currentTime)*1000+700)}
+$("music").addEventListener("click",()=>{playing=!playing;$("music").setAttribute("aria-pressed",playing);$("music").textContent=playing?"Music ♪ on":"Music ♪";if(playing)play();else clearTimeout(timer)});
+// actions
+const wishes=["May every little wish come true ✨","A year full of soft, happy moments ♡","You deserve all the good things ❀"];
+function party(){const r=$("cake").getBoundingClientRect();burst(r.left+r.width/2,r.top+30,70);for(let i=0;i<4;i++)setTimeout(()=>burst(Math.random()*W,H*.35,30),i*300);for(let i=0;i<7;i++)setTimeout(balloon,i*220)}
+let blown=false;
+$("blow").addEventListener("click",()=>{
+ if(blown){party();return}blown=true;
+ $("candles").parentNode.classList.add("out");
+ $("wish").textContent=wishes[Math.floor(Math.random()*wishes.length)];
+ party();
+ const l=$("letter");l.classList.remove("hidden");l.classList.add("reveal");
+ l.querySelectorAll(".poem p").forEach((p,i)=>{const lines=p.innerHTML.split("<br>");p.innerHTML=lines.map((t,j)=>`<span class="ln" style="animation-delay:${(i*1.1+j*.28+.9).toFixed(2)}s">${t}</span>`).join("")});
+ $("blow").textContent="Make it sparkle again ✨";
+ setTimeout(()=>l.scrollIntoView({behavior:"smooth",block:"start"}),1200)});
+$("balloons").addEventListener("click",()=>{for(let i=0;i<9;i++)setTimeout(balloon,i*180)});
+$("more").addEventListener("click",()=>{const l=$("last");l.classList.remove("hidden");l.classList.add("reveal");burst(W/2,H/2,50);l.scrollIntoView({behavior:"smooth",block:"center"})});
+$("again").addEventListener("click",party);
+$("giftOpen").addEventListener("click",()=>{const g=$("giftCard");g.classList.remove("hidden");g.classList.add("reveal");g.scrollIntoView({behavior:"smooth",block:"center"})});
+$("giftBtn").addEventListener("click",()=>{const g=$("gift");if(g.classList.contains("on")){party();return}g.classList.add("on");$("giftCard").classList.add("opened");$("giftHint").textContent="Surprise! ✨";$("giftBtn").setAttribute("aria-label","Gift opened");const r=g.getBoundingClientRect();burst(r.left+r.width/2,r.top+40,80);for(let i=0;i<3;i++)setTimeout(()=>burst(Math.random()*W,H*.3,30),i*250);for(let i=0;i<5;i++)setTimeout(balloon,i*200);setTimeout(()=>$("giftCard").scrollIntoView({behavior:"smooth",block:"center"}),900)});
+$("top").addEventListener("click",()=>scrollTo({top:0,behavior:"smooth"}));
+</script>
+</body>
+</html>
